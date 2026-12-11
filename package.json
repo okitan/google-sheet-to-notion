@@ -29,7 +29,7 @@
     "@notionhq/client": "5.34.0",
     "prettier": "3.10.2",
     "typescript": "7.0.2",
-    "vitest": "4.1.12"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=20.0.0"
