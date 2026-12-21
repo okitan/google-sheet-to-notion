@@ -28,7 +28,7 @@
     "@googleapis/sheets": "14.0.0",
     "@notionhq/client": "5.35.2",
     "prettier": "3.10.3",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "4.1.12"
   },
   "engines": {
